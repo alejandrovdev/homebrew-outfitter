@@ -3,9 +3,8 @@
 The Homebrew tap for [outfitter](https://github.com/alejandrovdev/outfitter).
 
 ```sh
-brew install alejandrovdev/outfitter/outfitter --HEAD
+brew install alejandrovdev/outfitter/outfitter
 outfitter --version
 ```
 
-There is no release yet, so the formula builds from `main` (`--HEAD`). See outfitter's README
-for setting it up.
+`--HEAD` builds the latest commit of `main` instead. See outfitter's README for setting it up.

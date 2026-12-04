@@ -1,8 +1,11 @@
 class Outfitter < Formula
   desc "Equip a project for an agent: tools, a dedicated browser, keys out of the chat"
   homepage "https://github.com/alejandrovdev/outfitter"
-  head "https://github.com/alejandrovdev/outfitter.git", branch: "main"
+  url "https://github.com/alejandrovdev/outfitter.git",
+      tag:      "v0.1.0",
+      revision: "bb78c1c3cff7732b12dfa429e1b859f2a972f9af"
   license "MIT"
+  head "https://github.com/alejandrovdev/outfitter.git", branch: "main"
 
   depends_on :macos
   depends_on "python@3.15"
