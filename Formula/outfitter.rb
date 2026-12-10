@@ -2,8 +2,8 @@ class Outfitter < Formula
   desc "Equip a project for an agent: tools, a dedicated browser, keys out of the chat"
   homepage "https://github.com/alejandrovdev/outfitter"
   url "https://github.com/alejandrovdev/outfitter.git",
-      tag:      "v0.2.0",
-      revision: "aab3943b8cfa6115eee5fd309b5137ca0538ac74"
+      tag:      "v0.2.1",
+      revision: "b3603a5bb4ad14755fa51d35288a06b927e9ef03"
   license "MIT"
   head "https://github.com/alejandrovdev/outfitter.git", branch: "main"
 
