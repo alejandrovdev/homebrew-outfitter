@@ -6,6 +6,7 @@ class Outfitter < Formula
       revision: "b3603a5bb4ad14755fa51d35288a06b927e9ef03"
   license "MIT"
   head "https://github.com/alejandrovdev/outfitter.git", branch: "main"
+  deprecate! date: "2026-12-19", because: "is replaced by wyvern squire and wyvern warden"
 
   depends_on :macos
   depends_on "python@3.15"
